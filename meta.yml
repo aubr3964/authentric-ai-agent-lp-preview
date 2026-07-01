@@ -1,0 +1,24 @@
+title: AUTHENTRIC AIエージェント初期導入パック LP
+created_at: 2026-07-01
+type: landing_page_mockup
+status: draft
+entrypoint: index.html
+source_images:
+  - assets/panel-01.png
+  - assets/panel-02.png
+  - assets/panel-03.png
+  - assets/panel-04.png
+  - assets/panel-05.png
+  - assets/panel-06.png
+implementation:
+  visual_reproduction: image_sections
+  conversion_layer: transparent_cta_hotspots_and_form_overlay
+  section_separation: per_panel_background_bands
+  brand_wordmark:
+    black: assets/brand-wordmark-black.png
+    white: assets/brand-wordmark-white.png
+  publish_ready: partial
+next_required_before_publish:
+  - form_endpoint
+  - analytics_tag
+  - privacy_policy_url

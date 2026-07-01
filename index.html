@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AUTHENTRIC AIエージェント初期導入パック</title>
+    <meta name="description" content="Claude Code、Codex、GitHub、Routinesを使い、AIエージェントを知っている状態から自分で動かせる状態へ導く初期導入パック。">
+    <meta property="og:title" content="AUTHENTRIC AIエージェント初期導入パック">
+    <meta property="og:description" content="2回のハンズオンで、AIエージェントの導入から実務利用まで。">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/panel-01.png">
+    <link rel="preload" as="image" href="assets/panel-01.png">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="lp" aria-label="AUTHENTRIC AIエージェント初期導入パック LP">
+      <h1 class="sr-only">AUTHENTRIC AIエージェント初期導入パック</h1>
+      <p class="sr-only">
+        Claude Code、Codex、GitHub、Routinesの導入から、実務で使える環境構築までを支援するLPです。
+      </p>
+
+      <section class="panel panel-01" aria-label="Claude Codeを知っているから自分で動かせる状態へ">
+        <img src="assets/panel-01.png" width="1491" height="1055" alt="Claude Codeを、知っているから自分で動かせる状態へ。" fetchpriority="high">
+        <a class="hotspot cta-hero" href="#consultation" data-cta="hero_consultation" aria-label="無料相談フォームへ移動"></a>
+        <a class="hotspot cta-service" href="#service" data-cta="hero_service" aria-label="サービス内容を見る"></a>
+      </section>
+
+      <section class="panel panel-02" aria-label="止まりがちなAI導入課題とAUTHENTRICの伴走">
+        <img src="assets/panel-02.png" width="1491" height="1055" alt="こんな状態で止まっていませんか。AUTHENTRICなら経営者が自分で触って判断できる状態まで伴走します。">
+      </section>
+
+      <section class="panel panel-03" id="service" aria-label="2回のハンズオン内容">
+        <img src="assets/panel-03.png" width="1491" height="1055" alt="2回のハンズオンで、導入から実務利用まで。">
+      </section>
+
+      <section class="panel panel-04" aria-label="納品物と使える環境">
+        <img src="assets/panel-04.png" width="1491" height="1055" alt="受けて終わりではなく、手元に使える環境が残ります。">
+        <a class="hotspot cta-deliverables-primary" href="#consultation" data-cta="deliverables_consultation" aria-label="無料相談を申し込む"></a>
+        <a class="hotspot cta-deliverables-secondary" href="#consultation" data-cta="deliverables_form" aria-label="無料相談フォームへ移動"></a>
+      </section>
+
+      <section class="panel panel-05" aria-label="6つの標準パックから1つ実装">
+        <img src="assets/panel-05.png" width="1491" height="1055" alt="6つの標準パックから1つ、実装します。">
+      </section>
+
+      <section class="panel panel-06" id="consultation" aria-label="無料相談フォーム">
+        <img src="assets/panel-06.png" width="1491" height="1055" alt="まずは無料相談から。無料相談フォーム。">
+        <form class="lead-form" data-lead-form aria-label="無料相談フォーム">
+          <label class="sr-only" for="company">会社名</label>
+          <input id="company" name="company" class="field field-company" autocomplete="organization" placeholder="例）株式会社〇〇〇〇">
+
+          <label class="sr-only" for="role">役職</label>
+          <input id="role" name="role" class="field field-role" autocomplete="organization-title" placeholder="例）代表取締役 / 部長">
+
+          <label class="sr-only" for="name">氏名</label>
+          <input id="name" name="name" class="field field-name" autocomplete="name" placeholder="例）山田 太郎" required>
+
+          <label class="sr-only" for="email">メールアドレス</label>
+          <input id="email" name="email" class="field field-email" type="email" autocomplete="email" placeholder="例）you@example.com" required>
+
+          <label class="sr-only" for="tel">電話番号</label>
+          <input id="tel" name="tel" class="field field-tel" type="tel" autocomplete="tel" placeholder="例）03-1234-5678">
+
+          <label class="sr-only" for="status">現在のAIの活用状況</label>
+          <input id="status" name="ai_status" class="field field-status" placeholder="例）情報収集中 / 一部で活用中 / 本格導入を検討中">
+
+          <button class="submit-hotspot" type="submit" data-cta="form_submit" aria-label="無料相談を申し込む"></button>
+          <p class="form-status sr-only" data-form-status aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <div class="toast" data-toast role="status" aria-live="polite"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
